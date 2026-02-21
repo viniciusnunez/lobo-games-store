@@ -1,0 +1,107 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Header */
+header {
+    background-color: #1a1a3d;
+    display: flex;
+    align-items: center; 
+    justify-content: space-between; 
+    padding: 10px 40px;
+    height: 150px;
+}
+
+.logoC {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    height: 190px; /* ajustei para caber melhor */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00bfff;
+}
+
+/* Main */
+main {
+    padding: 40px 20px;
+    background-color: #0f0f25;
+}
+
+/* Lista de jogos */
+.lista-jogos {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.lista-jogos a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 22px;
+    background: #1a1a3d;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.lista-jogos a:hover {
+    background: #00bfff;
+    color: #0f0f25;
+}
+
+/* Cards dos jogos */
+.detalhe-jogo {
+    max-width: 700px;
+    margin: 40px auto; 
+    text-align: center;
+    color: white;
+    background-color: rgba(26, 26, 61, 0.8);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.detalhe-jogo h2 {
+    font-size: 28px;
+    color: #00bfff;
+    margin-bottom: 20px;
+}
+
+.imagem-jogo {
+    width: 70%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+.descricao-jogo {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #dcdcdc;
+}
